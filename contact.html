@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Meet with Matt Rife</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html">Meet with Matt Rife</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#packages">VIP Packages</a></li>
+                <li><a href="index.html#booking">Book Now</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p class="section-subtitle">Have questions? Our event team is here to help</p>
+
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name *</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">Subject *</label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="">Select a subject...</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Booking Question">Booking Question</option>
+                                <option value="Payment Issue">Payment Issue</option>
+                                <option value="Special Request">Special Request</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="6" required placeholder="Tell us how we can help..."></textarea>
+                        </div>
+
+                        <!-- Honeypot Protection -->
+                        <div style="display: none;">
+                            <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <!-- CAPTCHA Simulation -->
+                        <div class="form-group captcha-group">
+                            <label>
+                                <input type="checkbox" id="contact-captcha" name="captcha" required>
+                                I'm not a robot - Please verify
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+
+                    <!-- Contact Confirmation -->
+                    <div id="contactConfirmation" class="confirmation-hidden">
+                        <div class="confirmation-box">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for contacting us. Our event team will get back to you shortly.</p>
+                            <button onclick="resetContactForm()" class="reset-btn">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Contact Info -->
+                <div class="contact-info-container">
+                    <h3>Quick Contact</h3>
+                    <div class="contact-info-box">
+                        <i class="fas fa-paper-plane"></i>
+                        <h4>Telegram</h4>
+                        <p>Fastest way to reach us</p>
+                        <a href="https://t.me/MeetwithMattrife" target="_blank" class="contact-link">@MeetwithMattrife</a>
+                    </div>
+
+                    <div class="contact-info-box">
+                        <i class="fas fa-clock"></i>
+                        <h4>Response Time</h4>
+                        <p>We typically respond within</p>
+                        <p class="highlight">24-48 hours</p>
+                    </div>
+
+                    <div class="contact-info-box">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Pro Tip</h4>
+                        <p>For faster responses, reach out via Telegram</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Meet with Matt Rife. All rights reserved.</p>
+            <p>For security: We protect your information with industry-standard encryption.</p>
+            <div class="social-links">
+                <a href="https://t.me/MeetwithMattrife" target="_blank"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "matt-rife-meet-greet",
+  "version": "1.0.0",
+  "description": "VIP Meet & Greet booking website for Matt Rife",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx http-server"
+  },
+  "keywords": [
+    "meet-and-greet",
+    "vip",
+    "booking",
+    "matt-rife"
+  ],
+  "author": "Matt Rife",
+  "license": "All Rights Reserved"
+}

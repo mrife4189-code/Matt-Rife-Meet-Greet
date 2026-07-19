@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet with Matt Rife - VIP Meet & Greet Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Meet with Matt Rife</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#packages">VIP Packages</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Exclusive VIP Meet & Greet Experience</h2>
+            <p>Get up close and personal with Matt Rife</p>
+            <a href="#packages" class="cta-button">Explore Packages</a>
+        </div>
+    </section>
+
+    <!-- VIP Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2>Choose Your VIP Package</h2>
+            <p class="section-subtitle">Select the perfect experience that suits you</p>
+            
+            <div class="packages-grid">
+                <!-- Standard Package -->
+                <div class="package-card standard">
+                    <div class="package-badge">Standard</div>
+                    <div class="package-price">$360</div>
+                    <div class="package-code">Code: SSV124</div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Private time with Matt (Short Duration)</li>
+                        <li><i class="fas fa-check"></i> One-on-one photo opportunity</li>
+                        <li><i class="fas fa-check"></i> Autograph included</li>
+                        <li><i class="fas fa-check"></i> Digital photos</li>
+                    </ul>
+                    <button class="book-btn" onclick="openBooking('Standard', 360, 'SSV124')">Book Now</button>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="package-card premium">
+                    <div class="package-badge popular">Premium</div>
+                    <div class="package-price">$540</div>
+                    <div class="package-code">Code: PPV236</div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Hotel suite private meet & greet</li>
+                        <li><i class="fas fa-check"></i> Just you and Matt in private setting</li>
+                        <li><i class="fas fa-check"></i> Personal photos and autographs</li>
+                        <li><i class="fas fa-check"></i> Coffee, chat & activities</li>
+                        <li><i class="fas fa-check"></i> Extended personal interaction</li>
+                    </ul>
+                    <button class="book-btn" onclick="openBooking('Premium', 540, 'PPV236')">Book Now</button>
+                </div>
+
+                <!-- Deluxe Package -->
+                <div class="package-card deluxe">
+                    <div class="package-badge">Deluxe</div>
+                    <div class="package-price">$720</div>
+                    <div class="package-code">Code: DDV674</div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Upscale boutique hotel meeting</li>
+                        <li><i class="fas fa-check"></i> Premium private suite access</li>
+                        <li><i class="fas fa-check"></i> Extended personal time</li>
+                        <li><i class="fas fa-check"></i> Premium refreshments</li>
+                        <li><i class="fas fa-check"></i> Professional photos & autographs</li>
+                    </ul>
+                    <button class="book-btn" onclick="openBooking('Deluxe', 720, 'DDV674')">Book Now</button>
+                </div>
+
+                <!-- Platinum Package -->
+                <div class="package-card platinum">
+                    <div class="package-badge premium-tier">Platinum</div>
+                    <div class="package-price">$1,080</div>
+                    <div class="package-code">Code: PPV125</div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Luxury resort or private villa</li>
+                        <li><i class="fas fa-check"></i> Ocean view suites & rooftop lounge</li>
+                        <li><i class="fas fa-check"></i> Dedicated personal host</li>
+                        <li><i class="fas fa-check"></i> Premium refreshments & dining</li>
+                        <li><i class="fas fa-check"></i> Longer exclusive session</li>
+                        <li><i class="fas fa-check"></i> Luxury gift bag included</li>
+                    </ul>
+                    <button class="book-btn" onclick="openBooking('Platinum', 1080, 'PPV125')">Book Now</button>
+                </div>
+
+                <!-- Elite Package -->
+                <div class="package-card elite">
+                    <div class="package-badge elite-badge">Elite</div>
+                    <div class="package-price">$1,800</div>
+                    <div class="package-code">Code: EEV763</div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-star"></i> Multi-day exclusive experience</li>
+                        <li><i class="fas fa-star"></i> Premium venue & ultimate luxury setting</li>
+                        <li><i class="fas fa-star"></i> Full day(s) with Matt Rife</li>
+                        <li><i class="fas fa-star"></i> VIP treatment throughout</li>
+                        <li><i class="fas fa-star"></i> All premium amenities included</li>
+                        <li><i class="fas fa-star"></i> Exclusive gift package</li>
+                        <li><i class="fas fa-star"></i> Private transportation option</li>
+                    </ul>
+                    <button class="book-btn" onclick="openBooking('Elite', 1800, 'EEV763')">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <h2>Book Your VIP Experience</h2>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="package">Select Package</label>
+                        <select id="package" required>
+                            <option value="">Choose a package...</option>
+                            <option value="Standard">Standard - $360</option>
+                            <option value="Premium">Premium - $540</option>
+                            <option value="Deluxe">Deluxe - $720</option>
+                            <option value="Platinum">Platinum - $1,080</option>
+                            <option value="Elite">Elite - $1,800</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="state">USA State/Location *</label>
+                        <select id="state" name="state" required>
+                            <option value="">Select a state...</option>
+                            <option value="Alabama">Alabama</option>
+                            <option value="Alaska">Alaska</option>
+                            <option value="Arizona">Arizona</option>
+                            <option value="Arkansas">Arkansas</option>
+                            <option value="California">California</option>
+                            <option value="Colorado">Colorado</option>
+                            <option value="Connecticut">Connecticut</option>
+                            <option value="Delaware">Delaware</option>
+                            <option value="Florida">Florida</option>
+                            <option value="Georgia">Georgia</option>
+                            <option value="Hawaii">Hawaii</option>
+                            <option value="Idaho">Idaho</option>
+                            <option value="Illinois">Illinois</option>
+                            <option value="Indiana">Indiana</option>
+                            <option value="Iowa">Iowa</option>
+                            <option value="Kansas">Kansas</option>
+                            <option value="Kentucky">Kentucky</option>
+                            <option value="Louisiana">Louisiana</option>
+                            <option value="Maine">Maine</option>
+                            <option value="Maryland">Maryland</option>
+                            <option value="Massachusetts">Massachusetts</option>
+                            <option value="Michigan">Michigan</option>
+                            <option value="Minnesota">Minnesota</option>
+                            <option value="Mississippi">Mississippi</option>
+                            <option value="Missouri">Missouri</option>
+                            <option value="Montana">Montana</option>
+                            <option value="Nebraska">Nebraska</option>
+                            <option value="Nevada">Nevada</option>
+                            <option value="New Hampshire">New Hampshire</option>
+                            <option value="New Jersey">New Jersey</option>
+                            <option value="New Mexico">New Mexico</option>
+                            <option value="New York">New York</option>
+                            <option value="North Carolina">North Carolina</option>
+                            <option value="North Dakota">North Dakota</option>
+                            <option value="Ohio">Ohio</option>
+                            <option value="Oklahoma">Oklahoma</option>
+                            <option value="Oregon">Oregon</option>
+                            <option value="Pennsylvania">Pennsylvania</option>
+                            <option value="Rhode Island">Rhode Island</option>
+                            <option value="South Carolina">South Carolina</option>
+                            <option value="South Dakota">South Dakota</option>
+                            <option value="Tennessee">Tennessee</option>
+                            <option value="Texas">Texas</option>
+                            <option value="Utah">Utah</option>
+                            <option value="Vermont">Vermont</option>
+                            <option value="Virginia">Virginia</option>
+                            <option value="Washington">Washington</option>
+                            <option value="West Virginia">West Virginia</option>
+                            <option value="Wisconsin">Wisconsin</option>
+                            <option value="Wyoming">Wyoming</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Special Requests (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special requests or preferences?"></textarea>
+                </div>
+
+                <!-- Honeypot Protection -->
+                <div style="display: none;">
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <!-- CAPTCHA Simulation -->
+                <div class="form-group captcha-group">
+                    <label>
+                        <input type="checkbox" id="captcha" name="captcha" required>
+                        I'm not a robot - Please verify
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Registration</button>
+            </form>
+
+            <!-- Confirmation Message -->
+            <div id="confirmationMessage" class="confirmation-hidden">
+                <div class="confirmation-box">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Registration Submitted!</h3>
+                    <p>Thank you for your registration!</p>
+                    <div class="confirmation-details">
+                        <p><strong>Package:</strong> <span id="confirmPackage"></span></p>
+                        <p><strong>Payment Code:</strong> <span id="confirmCode"></span></p>
+                    </div>
+                    <div class="payment-instructions">
+                        <h4>📱 Next Steps to Complete Payment:</h4>
+                        <p>Copy your payment code and send it to our event manager on Telegram:</p>
+                        <div class="telegram-link">
+                            <a href="https://t.me/MeetwithMattrife" target="_blank" class="telegram-btn">
+                                <i class="fab fa-telegram"></i> Continue to Telegram
+                            </a>
+                        </div>
+                        <p style="font-size: 0.9em; margin-top: 15px; color: #666;">
+                            Your confirmation email has been sent. Check your inbox for details.
+                        </p>
+                    </div>
+                    <button onclick="resetForm()" class="reset-btn">Book Another Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Meet with Matt Rife. All rights reserved.</p>
+            <p>For security: We protect your information with industry-standard encryption.</p>
+            <div class="social-links">
+                <a href="https://t.me/MeetwithMattrife" target="_blank"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
